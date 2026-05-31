@@ -19,7 +19,7 @@ const projects = [
     image: "/projects/portfolio.png",
     tags: ["React", "TailwindCSS", "JavaScript"],
     link: "#",
-    github: "#",
+    github: "https://github.com/amora04/personal-portfolio-react-tailwindcss",
   },
 ];
 
